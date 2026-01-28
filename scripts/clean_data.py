@@ -4,8 +4,8 @@ import re
 """
 Adjust input filename here. No need to touch code.
 """
-INPUT_XL = "raw_review_data.xlsx"
-OUTPUT_XL = "filtered_data.xlsx"
+INPUT_XL = "data/raw_review_data.xlsx"
+OUTPUT_XL = "data/filtered_data.xlsx"
 
 
 def normalize_brand(brand: str) -> str:
@@ -37,8 +37,9 @@ def main():
             "asins",
             "name",
             "brand",
+            "reviews.rating",
             "reviews.text",
-            "reviews.date",
+            "reviews.date"
         ]
     ].copy()
 
@@ -47,8 +48,9 @@ def main():
         columns={
             "asins": "product_id",
             "name": "product_name",
+            "reviews.rating": "review_rating",
             "reviews.text": "review_text",
-            "reviews.date": "review_date",
+            "reviews.date": "review_date"
         },
         inplace=True,
     )
