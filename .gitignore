@@ -1,8 +1,23 @@
+# --- Python ---
 venv/
-
-# Python cache
+.venv/
 __pycache__/
-*.pyc
+*.py[cod]
 
-# OS junk
+# --- Environment / secrets ---
+.env
+.env.*
+
+# --- macOS ---
 .DS_Store
+
+# --- Editor ---
+.vscode/
+
+# --- BI / Reports ---
+*.pbix
+*.twb
+*.twbx
+
+# --- Logs ---
+*.log
